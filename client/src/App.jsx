@@ -13,7 +13,7 @@ import { setUserData } from './redux/userSlice';
 import axios from 'axios'
 
 
-export const ServerUrl="http://localhost:8000"
+export const ServerUrl="https://ai-interviewer-9g1p.onrender.com"
 
 function App() {
 
